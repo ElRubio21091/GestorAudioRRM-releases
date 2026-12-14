@@ -12,6 +12,11 @@ streaming y sin internet.
   artista, álbum o lo más reciente.
 - Listas de reproducción: crear, reordenar arrastrando, portada propia o
   mosaico automático, y pasar canciones de una lista a otra.
+- Ocultar canciones que no quieres ver (notas de voz, tonos…) y cambiar el
+  nombre, artista, álbum o carátula de una canción, sin tocar el archivo.
+- Temas: claro, oscuro o el del sistema, negro puro, varios colores, el
+  color del fondo de pantalla o uno a tu gusto, y el reproductor con los
+  colores de la carátula.
 - Cola, aleatorio y repetir (todo o una).
 - Sigue sonando en segundo plano, con controles en la notificación, la
   pantalla de bloqueo y los auriculares Bluetooth.
