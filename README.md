@@ -17,6 +17,11 @@ streaming y sin internet.
 - Temas: claro, oscuro o el del sistema, negro puro, varios colores, el
   color del fondo de pantalla o uno a tu gusto, y el reproductor con los
   colores de la carátula.
+- Pestaña «Top»: canciones y artistas más escuchados hoy, esta semana, este
+  mes, este año o siempre, con el tiempo total escuchado. Todo se cuenta en
+  el propio móvil.
+- Puntuar canciones del 0 al 100: top 10 de tus mejor puntuadas y ordenar
+  cualquier lista por puntuación.
 - Cola, aleatorio y repetir (todo o una).
 - Sigue sonando en segundo plano, con controles en la notificación, la
   pantalla de bloqueo y los auriculares Bluetooth.
